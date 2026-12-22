@@ -4,11 +4,11 @@ go 1.26.6
 
 require (
 	github.com/fatih/color v1.19.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
-	github.com/zclconf/go-cty v1.20.0
+	github.com/urfave/cli/v3 v3.16.0
+	github.com/zclconf/go-cty v1.20.1
 )
 
 require (
