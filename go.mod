@@ -7,7 +7,7 @@ require (
 	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/urfave/cli/v3 v3.16.3
 	github.com/zclconf/go-cty v1.20.1
 )
 
